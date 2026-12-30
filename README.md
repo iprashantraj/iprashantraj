@@ -3,7 +3,7 @@
 <img src="assets/card.svg" width="100%" alt="Hi, I'm Prashant!! Three drawings of me on one card: listening to a Beatles tape, coding, and playing guitar" />
 
 <a href="https://iprashantraj.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&size=22&pause=1200&color=FABD2F&background=00000000&center=true&vCenter=true&width=600&height=50&duration=3000&lines=Hi%2C+I'm+Prashant+Raj;3rd+Year+CSE+Student+from+Ranchi;Building+AI+Automations;Night+Owl+-+Just+Vibes%2C+No+Coffee;One+Day+At+a+Time" alt="Typing SVG" />
+  <img src="assets/lines.svg" width="100%" alt="One Day At a Time. Building and learning. AI enthusiast." />
 </a>
 
 <br/>
