@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/card.svg" width="100%" alt="Hi, I'm Prashant!! Three drawings of me on one card: listening to a Beatles tape, coding, and playing guitar" />
+<img src="assets/card.svg" width="100%" alt="Hi, I'm Prashant!! A drawing of me coding at a laptop, between a Beatles tape with headphones and an acoustic guitar" />
 
 <a href="https://iprashantraj.vercel.app/">
   <img src="assets/lines.svg" width="100%" alt="One Day At a Time. Building and learning. AI enthusiast." />
@@ -15,8 +15,6 @@
 <a href="mailto:prashantrj.4535@gmail.com"><img src="https://img.shields.io/badge/Mail-fabd2f?style=for-the-badge&logo=gmail&logoColor=282828" /></a>
 
 </div>
-
-<br/>
 
 ## 🌆 About Me
 
