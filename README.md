@@ -20,12 +20,11 @@
 
 ## 🌆 About Me
 
-- 🎓 **3rd Year B.Tech CSE** student, based in Ranchi, Jharkhand, India
+- 🎓 **3rd Year B.Tech CSE** student, based in India
 - 🤖 Building towards **AI Automations** - agents, bots, and things that run while I sleep
 - 🌀 Creative · Deep-Thinker · Passionate
 - 🛠️ IDE of choice: **VS Code + Claude Code**
 - 😄 serial experimenter
-- 💬 **"One Day At a Time"**
 
 <br/>
 
