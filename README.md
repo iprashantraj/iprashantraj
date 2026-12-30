@@ -33,43 +33,6 @@
 
 <br/>
 
-
-
-## 🎸 Beyond the Code
-
-<div align="center">
-<table>
-<tr>
-<td align="center" width="33%">
-
-### 🎸
-**Guitar**
-<br/>
-<sub>Bedroom guitarist chasing riffs between builds</sub>
-
-</td>
-<td align="center" width="33%">
-
-### 🎧
-**Rock Music**
-<br/>
-<sub>Rock on repeat while the code compiles</sub>
-
-</td>
-<td align="center" width="33%">
-
-### 📸
-**Photography**
-<br/>
-<sub>Chasing golden hour, one frame at a time</sub>
-
-</td>
-</tr>
-</table>
-</div>
-
-<br/>
-
 <div align="center">
 
 ### 💬 "One Day At a Time"
