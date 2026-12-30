@@ -30,10 +30,6 @@
 
 <div align="center">
 
-### 💬 "One Day At a Time"
-
-<br/>
-
 <img src="https://komarev.com/ghpvc/?username=iprashantraj&color=fe8019&style=for-the-badge&label=PROFILE+VIEWS" />
 
 </div>
